@@ -1,0 +1,1288 @@
+{
+    "timetable": {
+        "A": {
+            "Monday": {
+                "09:00-10:00": {
+                    "subject": "PT",
+                    "teacherId": "PT"
+                },
+                "10:00-10:50": {
+                    "subject": "WT Lab",
+                    "teacherId": "HU"
+                },
+                "11:00-11:50": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "11:50-12:40": {
+                    "subject": "Lunch",
+                    "teacherId": ""
+                },
+                "12:40-01:30": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "01:30-02:20": {
+                    "subject": "HU",
+                    "teacherId": "HU"
+                },
+                "02:20-03:10": {
+                    "subject": "DSA Lab",
+                    "teacherId": "SN"
+                },
+                "03:10-04:00": {
+                    "subject": "A Block-Basement",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Tuesday": {
+                "09:00-10:00": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "10:00-10:50": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "11:00-11:50": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "11:50-12:40": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "12:40-01:30": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "01:30-02:20": {
+                    "subject": "COI",
+                    "teacherId": "AS"
+                },
+                "02:20-03:10": {
+                    "subject": "DBMS Lab",
+                    "teacherId": "RK"
+                },
+                "03:10-04:00": {
+                    "subject": "RK",
+                    "teacherId": "RK"
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Wednesday": {
+                "09:00-10:00": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "10:00-10:50": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "11:00-11:50": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "11:50-12:40": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "12:40-01:30": {
+                    "subject": "DAA Lab",
+                    "teacherId": "RS"
+                },
+                "01:30-02:20": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "02:20-03:10": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "03:10-04:00": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Thursday": {
+                "09:00-10:00": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "10:00-10:50": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "11:00-11:50": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "11:50-12:40": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "12:40-01:30": {
+                    "subject": "DAA Lab",
+                    "teacherId": "RS"
+                },
+                "01:30-02:20": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "02:20-03:10": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "03:10-04:00": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Friday": {
+                "09:00-10:00": {
+                    "subject": "WT Lab",
+                    "teacherId": "HU"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "11:00-11:50": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "11:50-12:40": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "12:40-01:30": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "01:30-02:20": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "02:20-03:10": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "03:10-04:00": {
+                    "subject": "A Block-Basement",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Saturday": {
+                "09:00-10:00": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "11:00-11:50": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "11:50-12:40": {
+                    "subject": "COI",
+                    "teacherId": "AS"
+                },
+                "12:40-01:30": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                }
+            }
+        },
+        "B": {
+            "Monday": {
+                "09:00-10:00": {
+                    "subject": "PT",
+                    "teacherId": "PT"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "AA"
+                },
+                "11:00-11:50": {
+                    "subject": "DBMS",
+                    "teacherId": "DS"
+                },
+                "11:50-12:40": {
+                    "subject": "Lunch",
+                    "teacherId": ""
+                },
+                "12:40-01:30": {
+                    "subject": "WT Lab",
+                    "teacherId": "HU"
+                },
+                "01:30-02:20": {
+                    "subject": "OOSD",
+                    "teacherId": "PS"
+                },
+                "02:20-03:10": {
+                    "subject": "DBMS",
+                    "teacherId": "DS"
+                },
+                "03:10-04:00": {
+                    "subject": "HU",
+                    "teacherId": "HU"
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Tuesday": {
+                "09:00-10:00": {
+                    "subject": "DBMS",
+                    "teacherId": "DS"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "AA"
+                },
+                "11:00-11:50": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "11:50-12:40": {
+                    "subject": "OOSD",
+                    "teacherId": "PS"
+                },
+                "12:40-01:30": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "01:30-02:20": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "02:20-03:10": {
+                    "subject": "DSA Lab",
+                    "teacherId": "SN"
+                },
+                "03:10-04:00": {
+                    "subject": "A Block-Basement",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Wednesday": {
+                "09:00-10:00": {
+                    "subject": "OOSD",
+                    "teacherId": "PS"
+                },
+                "10:00-10:50": {
+                    "subject": "COI",
+                    "teacherId": "AS"
+                },
+                "11:00-11:50": {
+                    "subject": "DBMS",
+                    "teacherId": "DS"
+                },
+                "11:50-12:40": {
+                    "subject": "DAA",
+                    "teacherId": "AA"
+                },
+                "12:40-01:30": {
+                    "subject": "OOSD",
+                    "teacherId": "PS"
+                },
+                "01:30-02:20": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "02:20-03:10": {
+                    "subject": "DBMS Lab",
+                    "teacherId": "DS"
+                },
+                "03:10-04:00": {
+                    "subject": "DS",
+                    "teacherId": "DS"
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Thursday": {
+                "09:00-10:00": {
+                    "subject": "DAA",
+                    "teacherId": "AA"
+                },
+                "10:00-10:50": {
+                    "subject": "OOSD",
+                    "teacherId": "PS"
+                },
+                "11:00-11:50": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "11:50-12:40": {
+                    "subject": "DBMS",
+                    "teacherId": "DS"
+                },
+                "12:40-01:30": {
+                    "subject": "DAA Lab",
+                    "teacherId": "AA"
+                },
+                "01:30-02:20": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "02:20-03:10": {
+                    "subject": "DBMS",
+                    "teacherId": "DS"
+                },
+                "03:10-04:00": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Friday": {
+                "09:00-10:00": {
+                    "subject": "Full Stack Lab",
+                    "teacherId": "DS"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA Lab",
+                    "teacherId": "AA"
+                },
+                "11:00-11:50": {
+                    "subject": "DAA",
+                    "teacherId": "AA"
+                },
+                "11:50-12:40": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "12:40-01:30": {
+                    "subject": "WT",
+                    "teacherId": "HU"
+                },
+                "01:30-02:20": {
+                    "subject": "OOSD",
+                    "teacherId": "PS"
+                },
+                "02:20-03:10": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "03:10-04:00": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Saturday": {
+                "09:00-10:00": {
+                    "subject": "OOSD",
+                    "teacherId": "PS"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "AA"
+                },
+                "11:00-11:50": {
+                    "subject": "DMW",
+                    "teacherId": "SCH"
+                },
+                "11:50-12:40": {
+                    "subject": "COI",
+                    "teacherId": "AS"
+                },
+                "12:40-01:30": {
+                    "subject": "DBMS",
+                    "teacherId": "DS"
+                }
+            },
+            "C": {
+                "Monday": {
+                    "09:00-10:00": {
+                        "subject": "PT",
+                        "teacherId": "PT"
+                    },
+                    "10:00-10:50": {
+                        "subject": "DBMS",
+                        "teacherId": "DS"
+                    },
+                    "11:00-11:50": {
+                        "subject": "OOSD",
+                        "teacherId": "PS"
+                    },
+                    "11:50-12:40": {
+                        "subject": "Lunch",
+                        "teacherId": ""
+                    },
+                    "12:40-01:30": {
+                        "subject": "DAA",
+                        "teacherId": "AA"
+                    },
+                    "01:30-02:20": {
+                        "subject": "COI",
+                        "teacherId": "AS"
+                    },
+                    "02:20-03:10": {
+                        "subject": "DAA Lab",
+                        "teacherId": "RM"
+                    },
+                    "03:10-04:00": {
+                        "subject": "P",
+                        "teacherId": "PT"
+                    },
+                    "04:00-04:50": {
+                        "subject": "L",
+                        "teacherId": ""
+                    }
+                },
+                "Tuesday": {
+                    "09:00-10:00": {
+                        "subject": "Full Stack Lab",
+                        "teacherId": "DS"
+                    },
+                    "10:00-10:50": {
+                        "subject": "DBMS",
+                        "teacherId": "DS"
+                    },
+                    "11:00-11:50": {
+                        "subject": "DAA",
+                        "teacherId": "AA"
+                    },
+                    "11:50-12:40": {
+                        "subject": "WT",
+                        "teacherId": "RO"
+                    },
+                    "12:40-01:30": {
+                        "subject": "DBMS",
+                        "teacherId": "DS"
+                    },
+                    "01:30-02:20": {
+                        "subject": "WT Lab",
+                        "teacherId": "RO"
+                    },
+                    "02:20-03:10": {
+                        "subject": "P",
+                        "teacherId": "PT"
+                    },
+                    "03:10-04:00": {
+                        "subject": "L",
+                        "teacherId": ""
+                    },
+                    "04:00-04:50": {
+                        "subject": "L",
+                        "teacherId": ""
+                    }
+                },
+                "Wednesday": {
+                    "09:00-10:00": {
+                        "subject": "DMW",
+                        "teacherId": "SCH"
+                    },
+                    "10:00-10:50": {
+                        "subject": "DAA",
+                        "teacherId": "AA"
+                    },
+                    "11:00-11:50": {
+                        "subject": "OOSD",
+                        "teacherId": "PS"
+                    },
+                    "11:50-12:40": {
+                        "subject": "DMW",
+                        "teacherId": "SCH"
+                    },
+                    "12:40-01:30": {
+                        "subject": "WT",
+                        "teacherId": "RO"
+                    },
+                    "01:30-02:20": {
+                        "subject": "DAA",
+                        "teacherId": "AA"
+                    },
+                    "02:20-03:10": {
+                        "subject": "L",
+                        "teacherId": ""
+                    },
+                    "03:10-04:00": {
+                        "subject": "A Block-Basement",
+                        "teacherId": ""
+                    },
+                    "04:00-04:50": {
+                        "subject": "L",
+                        "teacherId": ""
+                    }
+                },
+                "Thursday": {
+                    "09:00-10:00": {
+                        "subject": "P",
+                        "teacherId": "PT"
+                    },
+                    "10:00-10:50": {
+                        "subject": "WT Lab",
+                        "teacherId": "RO"
+                    },
+                    "11:00-11:50": {
+                        "subject": "DMW",
+                        "teacherId": "SCH"
+                    },
+                    "11:50-12:40": {
+                        "subject": "OOSD",
+                        "teacherId": "PS"
+                    },
+                    "12:40-01:30": {
+                        "subject": "WT",
+                        "teacherId": "RO"
+                    },
+                    "01:30-02:20": {
+                        "subject": "OOSD",
+                        "teacherId": "PS"
+                    },
+                    "02:20-03:10": {
+                        "subject": "L",
+                        "teacherId": ""
+                    },
+                    "03:10-04:00": {
+                        "subject": "A Block-Basement",
+                        "teacherId": ""
+                    },
+                    "04:00-04:50": {
+                        "subject": "L",
+                        "teacherId": ""
+                    }
+                },
+                "Friday": {
+                    "09:00-10:00": {
+                        "subject": "DAA",
+                        "teacherId": "AA"
+                    },
+                    "10:00-10:50": {
+                        "subject": "DBMS",
+                        "teacherId": "DS"
+                    },
+                    "11:00-11:50": {
+                        "subject": "DBMS Lab",
+                        "teacherId": "DS"
+                    },
+                    "11:50-12:40": {
+                        "subject": "DMW",
+                        "teacherId": "SCH"
+                    },
+                    "12:40-01:30": {
+                        "subject": "OOSD",
+                        "teacherId": "PS"
+                    },
+                    "01:30-02:20": {
+                        "subject": "DAA",
+                        "teacherId": "AA"
+                    },
+                    "02:20-03:10": {
+                        "subject": "DBMS",
+                        "teacherId": "DS"
+                    },
+                    "03:10-04:00": {
+                        "subject": "L",
+                        "teacherId": ""
+                    },
+                    "04:00-04:50": {
+                        "subject": "L",
+                        "teacherId": ""
+                    }
+                },
+                "Saturday": {
+                    "09:00-10:00": {
+                        "subject": "WT",
+                        "teacherId": "RO"
+                    },
+                    "10:00-10:50": {
+                        "subject": "DBMS",
+                        "teacherId": "DS"
+                    },
+                    "11:00-11:50": {
+                        "subject": "OOSD",
+                        "teacherId": "PS"
+                    },
+                    "11:50-12:40": {
+                        "subject": "DAA",
+                        "teacherId": "AA"
+                    },
+                    "12:40-01:30": {
+                        "subject": "DMW",
+                        "teacherId": "SCH"
+                    }
+                }
+            }
+        },
+        "D": {
+            "Monday": {
+                "09:00-10:00": {
+                    "subject": "PT",
+                    "teacherId": "PT"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "11:00-11:50": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "11:50-12:40": {
+                    "subject": "Lunch",
+                    "teacherId": ""
+                },
+                "12:40-01:30": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "01:30-02:20": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "02:20-03:10": {
+                    "subject": "AI Lab",
+                    "teacherId": "VU"
+                },
+                "03:10-04:00": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Tuesday": {
+                "09:00-10:00": {
+                    "subject": "AI",
+                    "teacherId": "VU"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "11:00-11:50": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "11:50-12:40": {
+                    "subject": "AI",
+                    "teacherId": "VU"
+                },
+                "12:40-01:30": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "01:30-02:20": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "02:20-03:10": {
+                    "subject": "CC",
+                    "teacherId": "VT"
+                },
+                "03:10-04:00": {
+                    "subject": "COI",
+                    "teacherId": "AS"
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Wednesday": {
+                "09:00-10:00": {
+                    "subject": "CC",
+                    "teacherId": "VT"
+                },
+                "10:00-10:50": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "11:00-11:50": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "11:50-12:40": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "12:40-01:30": {
+                    "subject": "AI",
+                    "teacherId": "VU"
+                },
+                "01:30-02:20": {
+                    "subject": "CC",
+                    "teacherId": "VT"
+                },
+                "02:20-03:10": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "03:10-04:00": {
+                    "subject": "A Block-Basement",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Thursday": {
+                "09:00-10:00": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "10:00-10:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "11:00-11:50": {
+                    "subject": "P",
+                    "teacherId": "PT"
+                },
+                "11:50-12:40": {
+                    "subject": "DSA Lab",
+                    "teacherId": "SN"
+                },
+                "12:40-01:30": {
+                    "subject": "AI",
+                    "teacherId": "VU"
+                },
+                "01:30-02:20": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "02:20-03:10": {
+                    "subject": "DAA Lab",
+                    "teacherId": "RM"
+                },
+                "03:10-04:00": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "04:00-04:50": {
+                    "subject": "CC",
+                    "teacherId": "VT"
+                }
+            },
+            "Friday": {
+                "09:00-10:00": {
+                    "subject": "DAA",
+                    "teacherId": "RS"
+                },
+                "10:00-10:50": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "11:00-11:50": {
+                    "subject": "AI",
+                    "teacherId": "VU"
+                },
+                "11:50-12:40": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "12:40-01:30": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "01:30-02:20": {
+                    "subject": "CC",
+                    "teacherId": "VT"
+                },
+                "02:20-03:10": {
+                    "subject": "DBMS Lab",
+                    "teacherId": "RK"
+                },
+                "03:10-04:00": {
+                    "subject": "L",
+                    "teacherId": ""
+                },
+                "04:00-04:50": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            },
+            "Saturday": {
+                "09:00-10:00": {
+                    "subject": "A Block-Basement",
+                    "teacherId": ""
+                },
+                "10:00-10:50": {
+                    "subject": "DBMS",
+                    "teacherId": "RK"
+                },
+                "11:00-11:50": {
+                    "subject": "OOSD",
+                    "teacherId": "RM"
+                },
+                "11:50-12:40": {
+                    "subject": "AI",
+                    "teacherId": "VU"
+                },
+                "12:40-01:30": {
+                    "subject": "L",
+                    "teacherId": ""
+                }
+            }
+        }
+    },
+    "E": {
+        "Monday": {
+            "09:00-10:00": {
+                "subject": "PT",
+                "teacherId": "PT"
+            },
+            "10:00-10:50": {
+                "subject": "CC",
+                "teacherId": "VT"
+            },
+            "11:00-11:50": {
+                "subject": "DAA",
+                "teacherId": "AA"
+            },
+            "11:50-12:40": {
+                "subject": "Lunch",
+                "teacherId": ""
+            },
+            "12:40-01:30": {
+                "subject": "OOSD",
+                "teacherId": "PS"
+            },
+            "01:30-02:20": {
+                "subject": "DBMS",
+                "teacherId": "DS"
+            },
+            "02:20-03:10": {
+                "subject": "Full Stack Lab",
+                "teacherId": "DS"
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Tuesday": {
+            "09:00-10:00": {
+                "subject": "Full Stack Lab",
+                "teacherId": "DS"
+            },
+            "10:00-10:50": {
+                "subject": "DAA",
+                "teacherId": "AA"
+            },
+            "11:00-11:50": {
+                "subject": "DBMS",
+                "teacherId": "DS"
+            },
+            "11:50-12:40": {
+                "subject": "OOSD",
+                "teacherId": "PS"
+            },
+            "12:40-01:30": {
+                "subject": "CC",
+                "teacherId": "VT"
+            },
+            "01:30-02:20": {
+                "subject": "DAA",
+                "teacherId": "AA"
+            },
+            "02:20-03:10": {
+                "subject": "DA",
+                "teacherId": "VU"
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Wednesday": {
+            "09:00-10:00": {
+                "subject": "DAV Lab",
+                "teacherId": "VU"
+            },
+            "10:00-10:50": {
+                "subject": "DA",
+                "teacherId": "VU"
+            },
+            "11:00-11:50": {
+                "subject": "DBMS",
+                "teacherId": "DS"
+            },
+            "11:50-12:40": {
+                "subject": "DAA",
+                "teacherId": "AA"
+            },
+            "12:40-01:30": {
+                "subject": "DBMS",
+                "teacherId": "DS"
+            },
+            "01:30-02:20": {
+                "subject": "OOSD",
+                "teacherId": "PS"
+            },
+            "02:20-03:10": {
+                "subject": "DA",
+                "teacherId": "VU"
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Thursday": {
+            "09:00-10:00": {
+                "subject": "CC",
+                "teacherId": "VT"
+            },
+            "10:00-10:50": {
+                "subject": "COI",
+                "teacherId": "AS"
+            },
+            "11:00-11:50": {
+                "subject": "DAA Lab",
+                "teacherId": "AA"
+            },
+            "11:50-12:40": {
+                "subject": "DBMS",
+                "teacherId": "DS"
+            },
+            "12:40-01:30": {
+                "subject": "DA",
+                "teacherId": "VU"
+            },
+            "01:30-02:20": {
+                "subject": "OOSD",
+                "teacherId": "PS"
+            },
+            "02:20-03:10": {
+                "subject": "DAA",
+                "teacherId": "AA"
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Friday": {
+            "09:00-10:00": {
+                "subject": "Full Stack DSA Lab",
+                "teacherId": "SN"
+            },
+            "10:00-10:50": {
+                "subject": "CC",
+                "teacherId": "VT"
+            },
+            "11:00-11:50": {
+                "subject": "OOSD",
+                "teacherId": "PS"
+            },
+            "11:50-12:40": {
+                "subject": "DBMS Lab",
+                "teacherId": "DS"
+            },
+            "12:40-01:30": {
+                "subject": "DA",
+                "teacherId": "VU"
+            },
+            "01:30-02:20": {
+                "subject": "DAA",
+                "teacherId": "AA"
+            },
+            "02:20-03:10": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Saturday": {
+            "09:00-10:00": {
+                "subject": "DBMS",
+                "teacherId": "DS"
+            },
+            "10:00-10:50": {
+                "subject": "DAA",
+                "teacherId": "AA"
+            },
+            "11:00-11:50": {
+                "subject": "DA",
+                "teacherId": "VU"
+            },
+            "11:50-12:40": {
+                "subject": "OOSD",
+                "teacherId": "PS"
+            },
+            "12:40-01:30": {
+                "subject": "CC",
+                "teacherId": "VT"
+            }
+        }
+    },
+    "F": {
+        "Monday": {
+            "09:00-10:00": {
+                "subject": "PT",
+                "teacherId": "PT"
+            },
+            "10:00-10:50": {
+                "subject": "Full Stack Lab",
+                "teacherId": "DS"
+            },
+            "11:00-11:50": {
+                "subject": "Lunch",
+                "teacherId": ""
+            },
+            "11:50-12:40": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "12:40-01:30": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "01:30-02:20": {
+                "subject": "DAA",
+                "teacherId": "RS"
+            },
+            "02:20-03:10": {
+                "subject": "WT",
+                "teacherId": "RO"
+            },
+            "03:10-04:00": {
+                "subject": "DBMS",
+                "teacherId": "RK"
+            },
+            "04:00-04:50": {
+                "subject": "PSI/DMW",
+                "teacherId": "SCH/RO"
+            }
+        },
+        "Tuesday": {
+            "09:00-10:00": {
+                "subject": "DBMS",
+                "teacherId": "RK"
+            },
+            "10:00-10:50": {
+                "subject": "PSI/DMW",
+                "teacherId": "SCH/RO"
+            },
+            "11:00-11:50": {
+                "subject": "COI",
+                "teacherId": "AS"
+            },
+            "11:50-12:40": {
+                "subject": "DBMS",
+                "teacherId": "RK"
+            },
+            "12:40-01:30": {
+                "subject": "DAA Lab",
+                "teacherId": "AA"
+            },
+            "01:30-02:20": {
+                "subject": "DAA",
+                "teacherId": "RS"
+            },
+            "02:20-03:10": {
+                "subject": "DA/OOSD",
+                "teacherId": "RM"
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Wednesday": {
+            "09:00-10:00": {
+                "subject": "DBMS",
+                "teacherId": "RK"
+            },
+            "10:00-10:50": {
+                "subject": "PSI/DMW",
+                "teacherId": "SCH/RO"
+            },
+            "11:00-11:50": {
+                "subject": "DA/OOSD",
+                "teacherId": "RM"
+            },
+            "11:50-12:40": {
+                "subject": "WT",
+                "teacherId": "RO"
+            },
+            "12:40-01:30": {
+                "subject": "DBMS Lab",
+                "teacherId": "RK"
+            },
+            "01:30-02:20": {
+                "subject": "DAA",
+                "teacherId": "RS"
+            },
+            "02:20-03:10": {
+                "subject": "DA/OOSD",
+                "teacherId": "RM"
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Thursday": {
+            "09:00-10:00": {
+                "subject": "Full Stack Lab",
+                "teacherId": "DS"
+            },
+            "10:00-10:50": {
+                "subject": "DAA",
+                "teacherId": "RS"
+            },
+            "11:00-11:50": {
+                "subject": "PSI/DMW",
+                "teacherId": "SCH/RO"
+            },
+            "11:50-12:40": {
+                "subject": "DBMS",
+                "teacherId": "RK"
+            },
+            "12:40-01:30": {
+                "subject": "DA/OOSD",
+                "teacherId": "RM"
+            },
+            "01:30-02:20": {
+                "subject": "WT Lab",
+                "teacherId": "RO"
+            },
+            "02:20-03:10": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "P",
+                "teacherId": "PT"
+            }
+        },
+        "Friday": {
+            "09:00-10:00": {
+                "subject": "WT Lab",
+                "teacherId": "RO"
+            },
+            "10:00-10:50": {
+                "subject": "DBMS",
+                "teacherId": "RK"
+            },
+            "11:00-11:50": {
+                "subject": "DAA",
+                "teacherId": "RS"
+            },
+            "11:50-12:40": {
+                "subject": "DAA",
+                "teacherId": "RS"
+            },
+            "12:40-01:30": {
+                "subject": "WT",
+                "teacherId": "RO"
+            },
+            "01:30-02:20": {
+                "subject": "DA/OOSD",
+                "teacherId": "RM"
+            },
+            "02:20-03:10": {
+                "subject": "PSI/DMW",
+                "teacherId": "SCH/RO"
+            },
+            "03:10-04:00": {
+                "subject": "L",
+                "teacherId": ""
+            },
+            "04:00-04:50": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        },
+        "Saturday": {
+            "09:00-10:00": {
+                "subject": "Full Stack DSA Lab",
+                "teacherId": "SN"
+            },
+            "10:00-10:50": {
+                "subject": "DA/OOSD",
+                "teacherId": "RM"
+            },
+            "11:00-11:50": {
+                "subject": "WT",
+                "teacherId": "RO"
+            },
+            "11:50-12:40": {
+                "subject": "DAA",
+                "teacherId": "RS"
+            },
+            "12:40-01:30": {
+                "subject": "L",
+                "teacherId": ""
+            }
+        }
+    }
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Analysis (Date Range)</title>
+
+    <!-- SheetJS for Excel Export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f6f9;
+            padding: 20px;
+        }
+
+        .container {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            max-width: 1300px;
+            margin: auto;
+        }
+
+        h1 { text-align: center; }
+
+        select,
+        input,
+        button {
+            margin: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover { background-color: #0056b3; }
+
+        /* CHECKBOX container */
+        #lectureContainer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            max-width: 450px;
+            margin: 10px;
+        }
+
+        .lecture-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: #f1f1f1;
+            padding: 6px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        th { background-color: #007bff; color: white; cursor: pointer; }
+
+        tr:nth-child(even) { background-color: #f9f9f9; }
+
+        .low { background-color: #f7c5c5 !important; }
+        .mid { background-color: #fff7c2 !important; }
+        .good { background-color: #c8f7c5 !important; }
+
+        .status-box {
+            max-height: 140px;
+            overflow-y: auto;
+            background: #fdfdfd;
+            padding: 6px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            font-size: 13px;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Attendance Analysis (Date Range)</h1>
+
+        <label for="sectionSelect">Section:</label>
+        <select id="sectionSelect"></select>
+
+        <!-- NEW: CHECKBOXES CONTAINER -->
+        <label>Lectures:</label>
+        <div id="lectureContainer"></div>
+
+        <label for="startDate">From:</label>
+        <input type="date" id="startDate">
+
+        <label for="endDate">To:</label>
+        <input type="date" id="endDate">
+
+        <button onclick="analyzeAttendance()">Show</button>
+        <button onclick="exportExcel()">Export</button>
+
+        <table id="reportTable">
+            <thead>
+                <tr>
+                    <th onclick="sortTable(0)">Roll No</th>
+                    <th onclick="sortTable(1)">Name</th>
+                    <th onclick="sortTable(2)">Total Lectures</th>
+                    <th onclick="sortTable(3)">Present</th>
+                    <th onclick="sortTable(4)">Absent</th>
+                    <th onclick="sortTable(5)">% Attendance</th>
+                    <th>Daily Status</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyAPt4vC-zOJ2yQT4Zr_wHcphRoR8wyTOzU",
+            authDomain: "attendance-system-64c3e.firebaseapp.com",
+            databaseURL: "https://attendance-system-64c3e-default-rtdb.firebaseio.com",
+            projectId: "attendance-system-64c3e",
+            storageBucket: "attendance-system-64c3e.firebasestorage.app",
+            messagingSenderId: "393280403965",
+            appId: "1:393280403965:web:3184dbcf3e066775090194"
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.database();
+
+        const sectionSelect = document.getElementById('sectionSelect');
+        const lectureContainer = document.getElementById('lectureContainer');
+        const reportTableBody = document.querySelector('#reportTable tbody');
+        const startDateInput = document.getElementById('startDate');
+        const endDateInput = document.getElementById('endDate');
+
+        /* Load Sections */
+        db.ref("students").once("value").then(snap => {
+            const students = snap.val() || {};
+            const sections = [...new Set(Object.values(students).map(s => s.section))];
+            sectionSelect.innerHTML = sections.map(s => `<option value="${s}">${s}</option>`).join("");
+            loadLectures();
+        });
+
+        sectionSelect.addEventListener("change", loadLectures);
+
+        /* Load Lectures → Create Checkboxes */
+        function loadLectures() {
+            const section = sectionSelect.value;
+
+            const timetable = {
+                "3A": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3B": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3C": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3D": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3E": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3F": ["Java", "DSA", "OS", "CN", "CN", "DBMS"]
+            };
+
+            const lectures = timetable[section] || [];
+            lectureContainer.innerHTML = "";
+
+            lectures.forEach(sub => {
+                const div = document.createElement("div");
+                div.className = "lecture-item";
+
+                div.innerHTML = `
+                    <input type="checkbox" class="lectureCheck" value="${sub}">
+                    <label>${sub}</label>
+                `;
+                lectureContainer.appendChild(div);
+            });
+        }
+
+        /* Get Selected Lectures */
+        function getSelectedLectures() {
+            return Array.from(document.querySelectorAll(".lectureCheck:checked"))
+                .map(c => c.value);
+        }
+
+        /* ----------------------- Main Attendance Logic ----------------------- */
+        async function analyzeAttendance() {
+            const section = sectionSelect.value;
+            const startDate = startDateInput.value;
+            const endDate = endDateInput.value;
+
+            if (!section) return alert("Select section first");
+            if (!startDate || !endDate) return alert("Select date range");
+
+            const selectedLectures = getSelectedLectures();
+            const filterEnabled = selectedLectures.length > 0;
+
+            const studentsSnap = await db.ref("students").orderByChild("section").equalTo(section).once("value");
+            const students = studentsSnap.val() || {};
+
+            const attendanceSnap = await db.ref(`attendance/${section}`).once("value");
+            const attendanceData = attendanceSnap.val() || {};
+
+            const summary = {};
+            for (let id in students) {
+                summary[id] = {
+                    name: students[id].name,
+                    roll: students[id].rollNo,
+                    present: 0,
+                    total: 0,
+                    log: []
+                };
+            }
+
+            const start = new Date(startDate);
+            const end = new Date(endDate);
+
+            for (let date in attendanceData) {
+                const current = new Date(date);
+                if (current < start || current > end) continue;
+
+                for (let lec in attendanceData[date]) {
+
+                    // Filter lectures if user selected specific ones
+                    if (filterEnabled && !selectedLectures.includes(lec)) continue;
+
+                    for (let sid in attendanceData[date][lec]) {
+                        if (!summary[sid]) continue;
+
+                        const status = attendanceData[date][lec][sid];
+                        summary[sid].total++;
+
+                        if (status === "present") {
+                            summary[sid].present++;
+                            summary[sid].log.push(`${date} (${lec}) : Present`);
+                        } else {
+                            summary[sid].log.push(`${date} (${lec}) : Absent`);
+                        }
+                    }
+                }
+            }
+
+            // Render Table
+            reportTableBody.innerHTML = "";
+
+            for (let id in summary) {
+                const s = summary[id];
+                const absent = s.total - s.present;
+                const percent = s.total ? ((s.present / s.total) * 100).toFixed(2) : 0;
+
+                let colorClass =
+                    percent < 50 ? "low" :
+                        percent < 75 ? "mid" :
+                            "good";
+
+                const row = document.createElement("tr");
+                row.className = colorClass;
+
+                row.innerHTML = `
+                    <td>${s.roll}</td>
+                    <td>${s.name}</td>
+                    <td>${s.total}</td>
+                    <td>${s.present}</td>
+                    <td>${absent}</td>
+                    <td>${percent}</td>
+                    <td><div class="status-box">${s.log.join("\n")}</div></td>
+                `;
+
+                reportTableBody.appendChild(row);
+            }
+        }
+
+        /* Sorting */
+        let sortDirections = {};
+        function sortTable(colIndex) {
+            let rows = Array.from(document.querySelectorAll("#reportTable tbody tr"));
+
+            sortDirections[colIndex] = !sortDirections[colIndex];
+            let direction = sortDirections[colIndex] ? 1 : -1;
+
+            rows.sort((a, b) => {
+                let A = a.children[colIndex].innerText.trim();
+                let B = b.children[colIndex].innerText.trim();
+                let numA = parseFloat(A);
+                let numB = parseFloat(B);
+
+                return (!isNaN(numA) && !isNaN(numB))
+                    ? (numA - numB) * direction
+                    : A.localeCompare(B) * direction;
+            });
+
+            rows.forEach(row => reportTableBody.appendChild(row));
+        }
+
+        /* Export */
+        function exportExcel() {
+            const wb = XLSX.utils.book_new();
+            const ws_data = [];
+
+            ws_data.push([
+                "Roll No",
+                "Name",
+                "Total Lectures",
+                "Present",
+                "Absent",
+                "% Attendance"
+            ]);
+
+            const rows = document.querySelectorAll("#reportTable tbody tr");
+
+            rows.forEach(row => {
+                const cells = row.children;
+                ws_data.push([
+                    cells[0].innerText,
+                    cells[1].innerText,
+                    cells[2].innerText,
+                    cells[3].innerText,
+                    cells[4].innerText,
+                    cells[5].innerText
+                ]);
+            });
+
+            const ws = XLSX.utils.aoa_to_sheet(ws_data);
+            XLSX.utils.book_append_sheet(wb, ws, "Attendance Report");
+
+            const section = sectionSelect.value || "Section";
+            const selectedLectures = getSelectedLectures().join("_") || "All";
+
+            XLSX.writeFile(wb, `Attendance_Report_${section}_${selectedLectures}.xlsx`);
+        }
+
+    </script>
+</body>
+
+</html>

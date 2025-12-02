@@ -1,0 +1,3343 @@
+{
+    "students": {
+        "2302310100001": {
+            "rollNo": "2302310100001",
+            "name": "ABHISHEK KUMAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100002": {
+            "rollNo": "2302310100002",
+            "name": "ADITYA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100004": {
+            "rollNo": "2302310100004",
+            "name": "ADITYA KUMAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100005": {
+            "rollNo": "2302310100005",
+            "name": "ADITYA PRATAP YADAV",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100006": {
+            "rollNo": "2302310100006",
+            "name": "ADITYA SHARMA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100007": {
+            "rollNo": "2302310100007",
+            "name": "AJEET SHARMA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100008": {
+            "rollNo": "2302310100008",
+            "name": "AKANSHI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100009": {
+            "rollNo": "2302310100009",
+            "name": "AKARSHAN SINGH",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100010": {
+            "rollNo": "2302310100010",
+            "name": "AMAN TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100011": {
+            "rollNo": "2302310100011",
+            "name": "AMAN TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100012": {
+            "rollNo": "2302310100012",
+            "name": "AMANAT HUSSAIN",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100013": {
+            "rollNo": "2302310100013",
+            "name": "ANAND PRATAP YADAV",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100014": {
+            "rollNo": "2302310100014",
+            "name": "ANIKET SHARMA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100015": {
+            "rollNo": "2302310100015",
+            "name": "ANKIT GUPTA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100016": {
+            "rollNo": "2302310100016",
+            "name": "ANKUSH KUMAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100017": {
+            "rollNo": "2302310100017",
+            "name": "ANSH CHAUDHARY",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100019": {
+            "rollNo": "2302310100019",
+            "name": "ANSHIKA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100020": {
+            "rollNo": "2302310100020",
+            "name": "ANSHIKA AGGARWAL",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100021": {
+            "rollNo": "2302310100021",
+            "name": "ANUJ",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100022": {
+            "rollNo": "2302310100022",
+            "name": "ANUJ KUMAR SINGH",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100023": {
+            "rollNo": "2302310100023",
+            "name": "ANURAG YADAV",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100024": {
+            "rollNo": "2302310100024",
+            "name": "ARISHA ALI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100027": {
+            "rollNo": "2302310100027",
+            "name": "ASHISH GUPTA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100028": {
+            "rollNo": "2302310100028",
+            "name": "Atul KUMAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100029": {
+            "rollNo": "2302310100029",
+            "name": "AYAN KHAN",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100030": {
+            "rollNo": "2302310100030",
+            "name": "AYUSH TOMAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100031": {
+            "rollNo": "2302310100031",
+            "name": "AYUSH TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100032": {
+            "rollNo": "2302310100032",
+            "name": "DEEPANSHI TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100033": {
+            "rollNo": "2302310100033",
+            "name": "DEEPANSHU",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100034": {
+            "rollNo": "2302310100034",
+            "name": "DEEPU KUMAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100036": {
+            "rollNo": "2302310100036",
+            "name": "DEVANSH TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100037": {
+            "rollNo": "2302310100037",
+            "name": "DIVAKAR GAUTAM",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100038": {
+            "rollNo": "2302310100038",
+            "name": "DIVYA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100039": {
+            "rollNo": "2302310100039",
+            "name": "EKTA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100040": {
+            "rollNo": "2302310100040",
+            "name": "FARHAN AKHTAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100041": {
+            "rollNo": "2302310100041",
+            "name": "GAGAN TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100042": {
+            "rollNo": "2302310100042",
+            "name": "GARV KAUSHIK",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100043": {
+            "rollNo": "2302310100043",
+            "name": "GOURI SHARMA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100044": {
+            "rollNo": "2302310100044",
+            "name": "GUNGUN",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100045": {
+            "rollNo": "2302310100045",
+            "name": "HAIMANT TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100046": {
+            "rollNo": "2302310100046",
+            "name": "HEMANT HINWAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100047": {
+            "rollNo": "2302310100047",
+            "name": "HEMANT RAJ",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100048": {
+            "rollNo": "2302310100048",
+            "name": "HIMANSHU",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100049": {
+            "rollNo": "2302310100049",
+            "name": "ISHA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100050": {
+            "rollNo": "2302310100050",
+            "name": "JAI UJJWAL",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100051": {
+            "rollNo": "2302310100051",
+            "name": "KANAK SHARMA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100052": {
+            "rollNo": "2302310100052",
+            "name": "KARAN MANDAL",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100053": {
+            "rollNo": "2302310100053",
+            "name": "KAVYA KAUSHIK",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100054": {
+            "rollNo": "2302310100054",
+            "name": "KRISH YADAV",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100055": {
+            "rollNo": "2302310100055",
+            "name": "KRISHNA TYAGI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100056": {
+            "rollNo": "2302310100056",
+            "name": "KUMKUM",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100057": {
+            "rollNo": "2302310100057",
+            "name": "KUNAL GAUTAM",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100058": {
+            "rollNo": "2302310100058",
+            "name": "KUNAL KUMAR",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100059": {
+            "rollNo": "2302310100059",
+            "name": "LAXMI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100060": {
+            "rollNo": "2302310100060",
+            "name": "MAHANANT SINGH",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100061": {
+            "rollNo": "2302310100061",
+            "name": "MD SHAHID ANSARI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100062": {
+            "rollNo": "2302310100062",
+            "name": "MOHD NAJAKAT ALI",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100063": {
+            "rollNo": "2302310100063",
+            "name": "NAMAN SHARMA",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100064": {
+            "rollNo": "2302310100064",
+            "name": "NEESHU KAUSHIK",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100065": {
+            "rollNo": "2302310100065",
+            "name": "NITISH YADAV",
+            "section": "3A",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100066": {
+            "rollNo": "2302310100066",
+            "name": "NITYA VASDEVA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100067": {
+            "rollNo": "2302310100067",
+            "name": "PALAK TYAGI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100068": {
+            "rollNo": "2302310100068",
+            "name": "PAYAL GUPTA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100069": {
+            "rollNo": "2302310100069",
+            "name": "PEARL CHAUDHARY",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100070": {
+            "rollNo": "2302310100070",
+            "name": "PRABHASH RANJAN SRIVASTAVA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100071": {
+            "rollNo": "2302310100071",
+            "name": "PRACHI CHAUHAN",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100072": {
+            "rollNo": "2302310100072",
+            "name": "PRANJAL SINGH",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100074": {
+            "rollNo": "2302310100074",
+            "name": "PRATYAKSH SHARMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100075": {
+            "rollNo": "2302310100075",
+            "name": "PRINCE KUMAR",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100076": {
+            "rollNo": "2302310100076",
+            "name": "PRIYANSHU",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100077": {
+            "rollNo": "2302310100077",
+            "name": "RAJAT",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100078": {
+            "rollNo": "2302310100078",
+            "name": "RANI SHARMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100079": {
+            "rollNo": "2302310100079",
+            "name": "RISHABH KUMAR",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100080": {
+            "rollNo": "2302310100080",
+            "name": "RITVI TYAGI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100081": {
+            "rollNo": "2302310100081",
+            "name": "RIYA CHOUDHARY",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100082": {
+            "rollNo": "2302310100082",
+            "name": "ROHIT",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100083": {
+            "rollNo": "2302310100083",
+            "name": "ROSHAN KUMAR JHA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100084": {
+            "rollNo": "2302310100084",
+            "name": "RUDRA VATS",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100085": {
+            "rollNo": "2302310100085",
+            "name": "SAGAR SINGH",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100086": {
+            "rollNo": "2302310100086",
+            "name": "SAHIL KUMAR SINGH",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100087": {
+            "rollNo": "2302310100087",
+            "name": "SANJANI MITTAL",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100088": {
+            "rollNo": "2302310100088",
+            "name": "SHAGUN NEHWAL",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100089": {
+            "rollNo": "2302310100089",
+            "name": "SHAHZADA MOON",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100090": {
+            "rollNo": "2302310100090",
+            "name": "SHANVI TYAGI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100091": {
+            "rollNo": "2302310100091",
+            "name": "SHIVAM",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100092": {
+            "rollNo": "2302310100092",
+            "name": "SHIVAM JHA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100093": {
+            "rollNo": "2302310100093",
+            "name": "SHIVAM TYAGI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100094": {
+            "rollNo": "2302310100094",
+            "name": "SHREYANSH KUMAR",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100095": {
+            "rollNo": "2302310100095",
+            "name": "SHUBHAM SINGH",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100096": {
+            "rollNo": "2302310100096",
+            "name": "SIDHARTHA TAYAL",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100097": {
+            "rollNo": "2302310100097",
+            "name": "SIMRAN",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100098": {
+            "rollNo": "2302310100098",
+            "name": "STUTI GUPTA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100099": {
+            "rollNo": "2302310100099",
+            "name": "SUBHARTI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100100": {
+            "rollNo": "2302310100100",
+            "name": "SUHAIL AAZAM",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100101": {
+            "rollNo": "2302310100101",
+            "name": "SUHANI SONI VERMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100102": {
+            "rollNo": "2302310100102",
+            "name": "SUMIT",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100103": {
+            "rollNo": "2302310100103",
+            "name": "SUMIT MISHRA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100104": {
+            "rollNo": "2302310100104",
+            "name": "SWETA GOSWAMI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100106": {
+            "rollNo": "2302310100106",
+            "name": "UDIT KUMAR",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100107": {
+            "rollNo": "2302310100107",
+            "name": "UTTKARSH PRATAP SINGH",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100109": {
+            "rollNo": "2302310100109",
+            "name": "VANSH SHARMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100110": {
+            "rollNo": "2302310100110",
+            "name": "VANSHIKA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100111": {
+            "rollNo": "2302310100111",
+            "name": "VARDAN",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100112": {
+            "rollNo": "2302310100112",
+            "name": "VIDHI CHOUDHARY",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100113": {
+            "rollNo": "2302310100113",
+            "name": "VIJAY NATH YADAV",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100114": {
+            "rollNo": "2302310100114",
+            "name": "VIRAT PAL",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100115": {
+            "rollNo": "2302310100115",
+            "name": "VIVEK SHARMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100116": {
+            "rollNo": "2302310100116",
+            "name": "VRINDA PAL",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100117": {
+            "rollNo": "2302310100117",
+            "name": "YASH CHAUDHARY",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100118": {
+            "rollNo": "2302310100118",
+            "name": "YASH SHARMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100119": {
+            "rollNo": "2302310100119",
+            "name": "YUG TYAGI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109001": {
+            "rollNo": "2402310109001",
+            "name": "AJAY RAJ TOMAR",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109002": {
+            "rollNo": "2402310109002",
+            "name": "ANKIT SINGH",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109003": {
+            "rollNo": "2402310109003",
+            "name": "ARYAN KUMAR",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109004": {
+            "rollNo": "2402310109004",
+            "name": "JATIN SHARMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109005": {
+            "rollNo": "2402310109005",
+            "name": "NIKHIL CHAUDHARY",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109006": {
+            "rollNo": "2402310109006",
+            "name": "SAGAR KUMAR",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109007": {
+            "rollNo": "2402310109007",
+            "name": "SANSKRITI TYAGI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109008": {
+            "rollNo": "2402310109008",
+            "name": "SHOAIB SAIFI",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310109009": {
+            "rollNo": "2402310109009",
+            "name": "VISHNU KANT SHARMA",
+            "section": "3B",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100001": {
+            "rollNo": "2307830100001",
+            "name": "AAKASH PATHAK",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100002": {
+            "rollNo": "2307830100002",
+            "name": "AAYUSH VASHISHTHA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100003": {
+            "rollNo": "2307830100003",
+            "name": "ABHISHEK",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100004": {
+            "rollNo": "2307830100004",
+            "name": "ABHISHEK SRIVASTAV",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100005": {
+            "rollNo": "2307830100005",
+            "name": "ADITI TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100007": {
+            "rollNo": "2307830100007",
+            "name": "ADITYA NARAYAN",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100008": {
+            "rollNo": "2307830100008",
+            "name": "ADITYA TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100009": {
+            "rollNo": "2307830100009",
+            "name": "ADITYA TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100010": {
+            "rollNo": "2307830100010",
+            "name": "AMAN KUMAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100011": {
+            "rollNo": "2307830100011",
+            "name": "AMISH KAMAL",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100012": {
+            "rollNo": "2307830100012",
+            "name": "AMIT MAURYA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100013": {
+            "rollNo": "2307830100013",
+            "name": "ANIKET MALIK",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100015": {
+            "rollNo": "2307830100015",
+            "name": "ANMOL",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100016": {
+            "rollNo": "2307830100016",
+            "name": "ANMOL SHARMA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100017": {
+            "rollNo": "2307830100017",
+            "name": "ANSH AGARWAL",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100018": {
+            "rollNo": "2307830100018",
+            "name": "ANSH JAIN",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100019": {
+            "rollNo": "2307830100019",
+            "name": "ANSHUL KUMAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100020": {
+            "rollNo": "2307830100020",
+            "name": "ARJUN VASHISHTH",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100021": {
+            "rollNo": "2307830100021",
+            "name": "ARYAN CHOUDHARY",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100022": {
+            "rollNo": "2307830100022",
+            "name": "ASTITVA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100024": {
+            "rollNo": "2307830100024",
+            "name": "AYAN MALIK",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100025": {
+            "rollNo": "2307830100025",
+            "name": "AYUSH TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100026": {
+            "rollNo": "2307830100026",
+            "name": "AYUSHI VYAS",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100027": {
+            "rollNo": "2307830100027",
+            "name": "BHANU PRAKASH SHARMA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100028": {
+            "rollNo": "2307830100028",
+            "name": "DEEPANSHU",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100030": {
+            "rollNo": "2307830100030",
+            "name": "DHANURDHAR SHARMA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100031": {
+            "rollNo": "2307830100031",
+            "name": "DHARVI SURI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100032": {
+            "rollNo": "2307830100032",
+            "name": "DIMPAL SOM",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100033": {
+            "rollNo": "2307830100033",
+            "name": "DIPANSHU GAUTAM",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100035": {
+            "rollNo": "2307830100035",
+            "name": "GAUTAM YADAV",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100036": {
+            "rollNo": "2307830100036",
+            "name": "HARIOM",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100038": {
+            "rollNo": "2307830100038",
+            "name": "HARSHIT",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100039": {
+            "rollNo": "2307830100039",
+            "name": "HEEMAAN RANA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100040": {
+            "rollNo": "2307830100040",
+            "name": "HIMANSHU",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100041": {
+            "rollNo": "2307830100041",
+            "name": "KARTIK SAINI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100042": {
+            "rollNo": "2307830100042",
+            "name": "KASHISH TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100043": {
+            "rollNo": "2307830100043",
+            "name": "KESHAV TOMAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100044": {
+            "rollNo": "2307830100044",
+            "name": "KHUSHI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100045": {
+            "rollNo": "2307830100045",
+            "name": "KRISHNA YADAV",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100046": {
+            "rollNo": "2307830100046",
+            "name": "MANISH KUMAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100047": {
+            "rollNo": "2307830100047",
+            "name": "MANSI SHARMA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100049": {
+            "rollNo": "2307830100049",
+            "name": "Mohit Tiwari",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100050": {
+            "rollNo": "2307830100050",
+            "name": "NAVNEET CHAUDHARY",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100051": {
+            "rollNo": "2307830100051",
+            "name": "NUPUR TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100052": {
+            "rollNo": "2307830100052",
+            "name": "OM SINGH",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100053": {
+            "rollNo": "2307830100053",
+            "name": "PANKAJ BHATT",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100055": {
+            "rollNo": "2307830100055",
+            "name": "PRABHAT DUBEY",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100056": {
+            "rollNo": "2307830100056",
+            "name": "RAGHAV SHARMA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100058": {
+            "rollNo": "2307830100058",
+            "name": "RASHI TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100059": {
+            "rollNo": "2307830100059",
+            "name": "RIYANSH SEHGAL",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100060": {
+            "rollNo": "2307830100060",
+            "name": "ROHIT KUMAR AMBEDKAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100061": {
+            "rollNo": "2307830100061",
+            "name": "ROHIT KUMAR YADAV",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100062": {
+            "rollNo": "2307830100062",
+            "name": "SACHIN KUMAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100064": {
+            "rollNo": "2307830100064",
+            "name": "SAKSHI PAL",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100065": {
+            "rollNo": "2307830100065",
+            "name": "SAMAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100066": {
+            "rollNo": "2307830100066",
+            "name": "SAMEER KHAN",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100067": {
+            "rollNo": "2307830100067",
+            "name": "SANJEET SINGH",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100069": {
+            "rollNo": "2307830100069",
+            "name": "SHARIM SIDDIQUE",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100076": {
+            "rollNo": "2307830100076",
+            "name": "SUMIT KUMAR JHA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100078": {
+            "rollNo": "2307830100078",
+            "name": "TAMANNA TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100079": {
+            "rollNo": "2307830100079",
+            "name": "TANISHQ TYAGI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100080": {
+            "rollNo": "2307830100080",
+            "name": "TANU CHAUDHARY",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100081": {
+            "rollNo": "2307830100081",
+            "name": "VISHAL SHARMA",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100082": {
+            "rollNo": "2307830100082",
+            "name": "VISHAL TOMAR",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100083": {
+            "rollNo": "2307830100083",
+            "name": "VITUL",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100084": {
+            "rollNo": "2307830100084",
+            "name": "VIVEK PRAJAPATI",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2307830100085": {
+            "rollNo": "2307830100085",
+            "name": "YASH",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2407830109001": {
+            "rollNo": "2407830109001",
+            "name": "LAKSHAY BHARDWAJ",
+            "section": "3C",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310100003": {
+            "rollNo": "2302310100003",
+            "name": "ADITYA KHANDELWAL",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530001": {
+            "rollNo": "2302311530001",
+            "name": "AARYAN TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530002": {
+            "rollNo": "2302311530002",
+            "name": "AAYUSH DHAMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530003": {
+            "rollNo": "2302311530003",
+            "name": "AAYUSHI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530005": {
+            "rollNo": "2302311530005",
+            "name": "ABHISHEK TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530007": {
+            "rollNo": "2302311530007",
+            "name": "AENA SHARMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530008": {
+            "rollNo": "2302311530008",
+            "name": "AFSHA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530009": {
+            "rollNo": "2302311530009",
+            "name": "AKASH PRAJAPATI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530010": {
+            "rollNo": "2302311530010",
+            "name": "AKHILESH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530011": {
+            "rollNo": "2302311530011",
+            "name": "AKSHAY PRATAP SINGH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530012": {
+            "rollNo": "2302311530012",
+            "name": "AMAN GUPTA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530013": {
+            "rollNo": "2302311530013",
+            "name": "AMAN KUMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530014": {
+            "rollNo": "2302311530014",
+            "name": "ANIKET",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530016": {
+            "rollNo": "2302311530016",
+            "name": "ANUSHKA CHOUDHARY",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530017": {
+            "rollNo": "2302311530017",
+            "name": "ARJUN VERMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530018": {
+            "rollNo": "2302311530018",
+            "name": "ARNAV SINDHU",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530019": {
+            "rollNo": "2302311530019",
+            "name": "ARNAV TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530020": {
+            "rollNo": "2302311530020",
+            "name": "ARVIND KUMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530021": {
+            "rollNo": "2302311530021",
+            "name": "ARYAN",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530022": {
+            "rollNo": "2302311530022",
+            "name": "ARYAN PANWAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530024": {
+            "rollNo": "2302311530024",
+            "name": "ASHUTOSH TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530027": {
+            "rollNo": "2302311530027",
+            "name": "AYUSH KUMAR MAURYA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530029": {
+            "rollNo": "2302311530029",
+            "name": "BHARAT PANDEY",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530030": {
+            "rollNo": "2302311530030",
+            "name": "BHAVNA TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530031": {
+            "rollNo": "2302311530031",
+            "name": "BHUMIKA TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530033": {
+            "rollNo": "2302311530033",
+            "name": "CHANDRA KANT SHARMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530034": {
+            "rollNo": "2302311530034",
+            "name": "CHARU",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530035": {
+            "rollNo": "2302311530035",
+            "name": "CHETAN VERMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530036": {
+            "rollNo": "2302311530036",
+            "name": "DEV VERMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530037": {
+            "rollNo": "2302311530037",
+            "name": "DISHA GUPTA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530038": {
+            "rollNo": "2302311530038",
+            "name": "GAURAV",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530039": {
+            "rollNo": "2302311530039",
+            "name": "HARDIK TOMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530040": {
+            "rollNo": "2302311530040",
+            "name": "HARISH KUMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530041": {
+            "rollNo": "2302311530041",
+            "name": "HARSH PANWAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530042": {
+            "rollNo": "2302311530042",
+            "name": "HIMANSHU SINGH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530043": {
+            "rollNo": "2302311530043",
+            "name": "HIMANSHU SINGH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530044": {
+            "rollNo": "2302311530044",
+            "name": "ISHA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530045": {
+            "rollNo": "2302311530045",
+            "name": "ISHIKA CHOUDHARY",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530046": {
+            "rollNo": "2302311530046",
+            "name": "JYOTI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530047": {
+            "rollNo": "2302311530047",
+            "name": "KARAN SINGH MAHAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530048": {
+            "rollNo": "2302311530048",
+            "name": "KARISHMA RAJPUT",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530049": {
+            "rollNo": "2302311530049",
+            "name": "KOMAL",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530050": {
+            "rollNo": "2302311530050",
+            "name": "MAHESH KUMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530051": {
+            "rollNo": "2302311530051",
+            "name": "MOHD SAHIL",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530052": {
+            "rollNo": "2302311530052",
+            "name": "MOHIT JAGURI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530053": {
+            "rollNo": "2302311530053",
+            "name": "NAINA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530054": {
+            "rollNo": "2302311530054",
+            "name": "NAINA VARSHNEY",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530055": {
+            "rollNo": "2302311530055",
+            "name": "NAINI TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530056": {
+            "rollNo": "2302311530056",
+            "name": "NAVEEN SINGH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530057": {
+            "rollNo": "2302311530057",
+            "name": "NICKY",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530058": {
+            "rollNo": "2302311530058",
+            "name": "NIKHIL TOMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530059": {
+            "rollNo": "2302311530059",
+            "name": "NITESH JOSHI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530062": {
+            "rollNo": "2302311530062",
+            "name": "POORNIMA SINGH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530063": {
+            "rollNo": "2302311530063",
+            "name": "PREET MOHAN TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530064": {
+            "rollNo": "2302311530064",
+            "name": "PRINCE CHAUHAN",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530065": {
+            "rollNo": "2302311530065",
+            "name": "PRINCE TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530066": {
+            "rollNo": "2302311530066",
+            "name": "PRIYANSHU SHARMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530067": {
+            "rollNo": "2302311530067",
+            "name": "RIHAN MALIK",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530068": {
+            "rollNo": "2302311530068",
+            "name": "RISHABH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530069": {
+            "rollNo": "2302311530069",
+            "name": "RITIK SHARMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530070": {
+            "rollNo": "2302311530070",
+            "name": "RIYA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530071": {
+            "rollNo": "2302311530071",
+            "name": "RONIT",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530072": {
+            "rollNo": "2302311530072",
+            "name": "SACHIN KUMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530073": {
+            "rollNo": "2302311530073",
+            "name": "SAMIKSHA KAUSHIK",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530074": {
+            "rollNo": "2302311530074",
+            "name": "SANDALI JAISWAL",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530075": {
+            "rollNo": "2302311530075",
+            "name": "SANSKRITI TYAGI",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530076": {
+            "rollNo": "2302311530076",
+            "name": "SHARAD SHARMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530077": {
+            "rollNo": "2302311530077",
+            "name": "SHIVAM DUBEY",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530078": {
+            "rollNo": "2302311530078",
+            "name": "SHIVAM KAUSHIK",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530079": {
+            "rollNo": "2302311530079",
+            "name": "SURAJ KUMAR JHA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530080": {
+            "rollNo": "2302311530080",
+            "name": "TAN ISHQ KUMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530081": {
+            "rollNo": "2302311530081",
+            "name": "UDIT",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530082": {
+            "rollNo": "2302311530082",
+            "name": "VANSH",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530083": {
+            "rollNo": "2302311530083",
+            "name": "VANSH DHAMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530084": {
+            "rollNo": "2302311530084",
+            "name": "VASHU SHARMA",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311530087": {
+            "rollNo": "2302311530087",
+            "name": "YOGESH KUMAR",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402311539001": {
+            "rollNo": "2402311539001",
+            "name": "ASIM",
+            "section": "3D",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540002": {
+            "rollNo": "2302311540002",
+            "name": "AAKASH TYAGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540003": {
+            "rollNo": "2302311540003",
+            "name": "ABHAY PRATAP SINGH",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540004": {
+            "rollNo": "2302311540004",
+            "name": "ABHAY TOMAR",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540005": {
+            "rollNo": "2302311540005",
+            "name": "ABHISHEK",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540006": {
+            "rollNo": "2302311540006",
+            "name": "ABHISHEK GOEL",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540007": {
+            "rollNo": "2302311540007",
+            "name": "ABHISHEK KUSHWAHA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540008": {
+            "rollNo": "2302311540008",
+            "name": "ADITYA YADAV",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540009": {
+            "rollNo": "2302311540009",
+            "name": "AISIKA TYAGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540010": {
+            "rollNo": "2302311540010",
+            "name": "ANKIT SHUKLA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540011": {
+            "rollNo": "2302311540011",
+            "name": "ANKUR CHAUDHARY",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540012": {
+            "rollNo": "2302311540012",
+            "name": "ANSH RATHI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540013": {
+            "rollNo": "2302311540013",
+            "name": "ANSHIKA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540015": {
+            "rollNo": "2302311540015",
+            "name": "ARPAN",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540017": {
+            "rollNo": "2302311540017",
+            "name": "ARYAN",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540019": {
+            "rollNo": "2302311540019",
+            "name": "ATUL CHAUHAN",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540020": {
+            "rollNo": "2302311540020",
+            "name": "CHIRAG CHOUDHARY",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540021": {
+            "rollNo": "2302311540021",
+            "name": "DEEPAKSHI VASHISHTHA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540022": {
+            "rollNo": "2302311540022",
+            "name": "DEV DWIVEDI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540023": {
+            "rollNo": "2302311540023",
+            "name": "DEV TYAGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540024": {
+            "rollNo": "2302311540024",
+            "name": "EKANSH VATSYA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540025": {
+            "rollNo": "2302311540025",
+            "name": "GAURAV KUMAR",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540026": {
+            "rollNo": "2302311540026",
+            "name": "HAPPY SHARMA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540027": {
+            "rollNo": "2302311540027",
+            "name": "HARSH KUMAR",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540029": {
+            "rollNo": "2302311540029",
+            "name": "HARSH TYAGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540030": {
+            "rollNo": "2302311540030",
+            "name": "HARSHIT KAUSHIK",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540031": {
+            "rollNo": "2302311540031",
+            "name": "JANVI BHARDWAJ",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540032": {
+            "rollNo": "2302311540032",
+            "name": "KAARTIKEYA TYAGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540033": {
+            "rollNo": "2302311540033",
+            "name": "LUVKUSH",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540034": {
+            "rollNo": "2302311540034",
+            "name": "MANSI GUPTA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540035": {
+            "rollNo": "2302311540035",
+            "name": "MUKUL",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540036": {
+            "rollNo": "2302311540036",
+            "name": "MUSKAN VERMA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540037": {
+            "rollNo": "2302311540037",
+            "name": "MUSKAN YADAV",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540039": {
+            "rollNo": "2302311540039",
+            "name": "NISHITA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540040": {
+            "rollNo": "2302311540040",
+            "name": "PALAK SINGH",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540042": {
+            "rollNo": "2302311540042",
+            "name": "ROHIT SINGH NEGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540043": {
+            "rollNo": "2302311540043",
+            "name": "SAMBHAV SINGHAL",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540044": {
+            "rollNo": "2302311540044",
+            "name": "SHAKSHI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540045": {
+            "rollNo": "2302311540045",
+            "name": "SHIKHAR TIWARI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540046": {
+            "rollNo": "2302311540046",
+            "name": "SHIVAM TYAGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540047": {
+            "rollNo": "2302311540047",
+            "name": "SHUBHAM JAISWAL",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540048": {
+            "rollNo": "2302311540048",
+            "name": "SUMIT SHARMA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540049": {
+            "rollNo": "2302311540049",
+            "name": "TRIPTI NIRWAN",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540050": {
+            "rollNo": "2302311540050",
+            "name": "UDIT KUMAR",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540051": {
+            "rollNo": "2302311540051",
+            "name": "UJJAWAL TYAGI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540052": {
+            "rollNo": "2302311540052",
+            "name": "UJJWAL SINGH",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540053": {
+            "rollNo": "2302311540053",
+            "name": "VAISHNAVI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540054": {
+            "rollNo": "2302311540054",
+            "name": "VANDNA KUMARI",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540055": {
+            "rollNo": "2302311540055",
+            "name": "VANSH SHARMA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540056": {
+            "rollNo": "2302311540056",
+            "name": "VANSHAJ CHAUDHARY",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540057": {
+            "rollNo": "2302311540057",
+            "name": "VANSHIKA CHAUDHARY",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540058": {
+            "rollNo": "2302311540058",
+            "name": "VINAY TOMAR",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540059": {
+            "rollNo": "2302311540059",
+            "name": "YAGYA DUTT KAUSHIK",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540060": {
+            "rollNo": "2302311540060",
+            "name": "YASH KUMAR",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311540061": {
+            "rollNo": "2302311540061",
+            "name": "YASH SHARMA",
+            "section": "3E",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2202310130024": {
+            "rollNo": "2202310130024",
+            "name": "KINSHUK SINGH",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2202310130028": {
+            "rollNo": "2202310130028",
+            "name": "MANISH",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130001": {
+            "rollNo": "2302310130001",
+            "name": "AAYUSH KUMAR",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130002": {
+            "rollNo": "2302310130002",
+            "name": "ABHISHEK",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130003": {
+            "rollNo": "2302310130003",
+            "name": "AIMAN HIRANWAR",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130004": {
+            "rollNo": "2302310130004",
+            "name": "AKSHAR JHA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130006": {
+            "rollNo": "2302310130006",
+            "name": "ANKIT KUMAR MAURYA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130009": {
+            "rollNo": "2302310130009",
+            "name": "ANMOL MISHRA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130010": {
+            "rollNo": "2302310130010",
+            "name": "ANSHIKA SHARMA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130012": {
+            "rollNo": "2302310130012",
+            "name": "ARPIT KASANA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130013": {
+            "rollNo": "2302310130013",
+            "name": "ASHISH RANJAN",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130014": {
+            "rollNo": "2302310130014",
+            "name": "DEEPIKA KUMARI",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130015": {
+            "rollNo": "2302310130015",
+            "name": "DHRUV GUPTA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130016": {
+            "rollNo": "2302310130016",
+            "name": "FAREED",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130017": {
+            "rollNo": "2302310130017",
+            "name": "HARSH KUMAR",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130018": {
+            "rollNo": "2302310130018",
+            "name": "HARSH TYAGI",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130019": {
+            "rollNo": "2302310130019",
+            "name": "HIMANSHI SHARMA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130020": {
+            "rollNo": "2302310130020",
+            "name": "JAI YADAV",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130021": {
+            "rollNo": "2302310130021",
+            "name": "KANAK",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130022": {
+            "rollNo": "2302310130022",
+            "name": "KHUSHI YADAV",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130023": {
+            "rollNo": "2302310130023",
+            "name": "LAVESH KUMAR",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130024": {
+            "rollNo": "2302310130024",
+            "name": "MANSHI YADAV",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130026": {
+            "rollNo": "2302310130026",
+            "name": "NAMAN VASHISHTHA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130027": {
+            "rollNo": "2302310130027",
+            "name": "NIRDOSH YADAV",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130030": {
+            "rollNo": "2302310130030",
+            "name": "PARAS",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130031": {
+            "rollNo": "2302310130031",
+            "name": "PRAVEEN KUMAR",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130032": {
+            "rollNo": "2302310130032",
+            "name": "PRIYANSHU",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130033": {
+            "rollNo": "2302310130033",
+            "name": "SATYAM SAINI",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130034": {
+            "rollNo": "2302310130034",
+            "name": "SHASHANK",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130035": {
+            "rollNo": "2302310130035",
+            "name": "SHIVAM KUMAR YADAV",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130036": {
+            "rollNo": "2302310130036",
+            "name": "SUMIT KUMAR",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130037": {
+            "rollNo": "2302310130037",
+            "name": "VANSH",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130039": {
+            "rollNo": "2302310130039",
+            "name": "VISHAL SHARMA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302310130041": {
+            "rollNo": "2302310130041",
+            "name": "YUG KASHYAP",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310139001": {
+            "rollNo": "2402310139001",
+            "name": "AAKASH",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2402310139002": {
+            "rollNo": "2402310139002",
+            "name": "Vaibhav sharma",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2202311550017": {
+            "rollNo": "2202311550017",
+            "name": "Varun Prajapati",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550001": {
+            "rollNo": "2302311550001",
+            "name": "AYUSH TYAGI",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550002": {
+            "rollNo": "2302311550002",
+            "name": "DEEPANSHU TYAGI",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550004": {
+            "rollNo": "2302311550004",
+            "name": "GAURAV SINGH",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550005": {
+            "rollNo": "2302311550005",
+            "name": "HARSH SHARMA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550006": {
+            "rollNo": "2302311550006",
+            "name": "HIMANSHU",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550008": {
+            "rollNo": "2302311550008",
+            "name": "KRATI SHARMA",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550009": {
+            "rollNo": "2302311550009",
+            "name": "KUNAL",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550012": {
+            "rollNo": "2302311550012",
+            "name": "NISHU NAYAK",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550013": {
+            "rollNo": "2302311550013",
+            "name": "NITESH SAH",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550014": {
+            "rollNo": "2302311550014",
+            "name": "RAJEEV CHAUHAN",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550016": {
+            "rollNo": "2302311550016",
+            "name": "SANJAY KUMAR",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550017": {
+            "rollNo": "2302311550017",
+            "name": "SHANU YADAV",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550018": {
+            "rollNo": "2302311550018",
+            "name": "SHIVAM CHAUDHARY",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550019": {
+            "rollNo": "2302311550019",
+            "name": "SUMIT",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        },
+        "2302311550020": {
+            "rollNo": "2302311550020",
+            "name": "UDDESHYA GOND",
+            "section": "3F",
+            "semester": 5,
+            "year": 3,
+            "mobile": "",
+            "email": ""
+        }
+    }
+}

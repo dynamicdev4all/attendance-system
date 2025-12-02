@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance ERP - Admin Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1,
+        h2 {
+            text-align: center;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        input,
+        select,
+        button {
+            margin: 5px;
+            padding: 6px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        /* Global Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f6fa;
+            margin: 0;
+            padding: 20px;
+            color: #2f3640;
+        }
+
+        h1,
+        h2 {
+            text-align: center;
+            color: #2f3640;
+        }
+
+        /* Buttons */
+        button {
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 15px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #357ab8;
+        }
+
+        /* Inputs & Selects */
+        input,
+        select {
+            padding: 8px 10px;
+            margin: 5px 5px 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+            outline: none;
+            width: 200px;
+            box-sizing: border-box;
+        }
+
+        input:focus,
+        select:focus {
+            border-color: #4a90e2;
+            box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+        }
+
+        .current-lecture {
+            background-color: #fff3b0;
+            /* soft yellow highlight */
+            font-weight: bold;
+        }
+
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #4a90e2;
+            color: white;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #e1eaff;
+        }
+
+        /* Layout */
+        input[type="text"],
+        input[type="email"],
+        select {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .section-header {
+            margin-top: 30px;
+            margin-bottom: 10px;
+            font-size: 20px;
+            color: #4a4a4a;
+            border-bottom: 2px solid #4a90e2;
+            padding-bottom: 5px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+
+            input,
+            select,
+            button {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            table,
+            thead,
+            tbody,
+            th,
+            td,
+            tr {
+                display: block;
+            }
+
+            th {
+                display: none;
+            }
+
+            td {
+                position: relative;
+                padding-left: 50%;
+                text-align: right;
+            }
+
+            td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 15px;
+                width: 45%;
+                padding-left: 10px;
+                font-weight: bold;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Admin Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+
+    <h2>Students Management</h2>
+    <input type="text" id="stuName" placeholder="Name">
+    <input type="text" id="stuRoll" placeholder="Roll No">
+    <select id="stuSection">
+        <option value="3A">3A</option>
+        <option value="3B">3B</option>
+        <option value="3C">3C</option>
+        <option value="3D">3D</option>
+        <option value="3E">3E</option>
+        <option value="3F">3F</option>
+    </select>
+    <button onclick="addStudent()">Add Student</button>
+
+    <table id="studentsTable">
+        <thead>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Section</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>Teachers Management</h2>
+
+    <label for="teacherName">Name:</label>
+    <input type="text" id="teacherName" placeholder="Enter teacher name" required>
+
+    <label for="teacherEmail">Email:</label>
+    <input type="email" id="teacherEmail" placeholder="Enter email" required>
+
+    <label for="teacherSubjects">Subjects:</label>
+    <select id="teacherSubjects">
+        <option value="Java">Java</option>
+        <option value="DBMS">DBMS</option>
+        <option value="DAA">DAA</option>
+        <option value="WT">WT</option>
+        <option value="OOSD">OOSD</option>
+        <option value="DMW">DMW</option>
+        <option value="COI">COI</option>
+        <option value="AI">AI</option>
+        <option value="CC">CC</option>
+        <option value="DAV">DAV</option>
+    </select>
+
+    <button onclick="addTeacher()">Add Teacher</button>
+
+
+    <table id="teachersTable">
+        <thead>
+            <tr>
+                <th>Teacher ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Subjects</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>Timetable Management</h2>
+
+    <label for="ttSection">Select Section:</label>
+    <select id="ttSection">
+        <option value="A">3A</option>
+        <option value="B">3B</option>
+        <option value="C">3C</option>
+        <option value="D">3D</option>
+        <option value="E">3E</option>
+        <option value="F">3F</option>
+    </select>
+
+    <label for="ttDay">Select Day:</label>
+    <select id="ttDay">
+        <option value="Monday">Monday</option>
+        <option value="Tuesday">Tuesday</option>
+        <option value="Wednesday">Wednesday</option>
+        <option value="Thursday">Thursday</option>
+        <option value="Friday">Friday</option>
+        <option value="Saturday">Saturday</option>
+    </select>
+
+    <table id="timetableTable">
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Time</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <input type="text" id="newSubject" placeholder="Subject">
+    <input type="text" id="newTime" placeholder="Time (e.g., 9:00-10:00)">
+    <button onclick="addLecture()">Add Lecture</button>
+    <button onclick="saveTimetable()">Save Timetable</button>
+
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyAPt4vC-zOJ2yQT4Zr_wHcphRoR8wyTOzU",
+            authDomain: "attendance-system-64c3e.firebaseapp.com",
+            databaseURL: "https://attendance-system-64c3e-default-rtdb.firebaseio.com",
+            projectId: "attendance-system-64c3e",
+            storageBucket: "attendance-system-64c3e.firebasestorage.app",
+            messagingSenderId: "393280403965",
+            appId: "1:393280403965:web:3184dbcf3e066775090194",
+            measurementId: "G-DNBJT43SWB"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.database();
+
+        let userRole = localStorage.getItem('userRole');
+        if (userRole !== 'admin') { alert("Access denied"); window.location.href = 'login.html'; }
+
+        const studentsTableBody = document.querySelector('#studentsTable tbody');
+        const teachersTableBody = document.querySelector('#teachersTable tbody');
+
+        // ---------------- LOAD STUDENTS ----------------
+        function loadStudents() {
+            db.ref('students').once('value').then(snapshot => {
+                const students = snapshot.val() || {};
+                studentsTableBody.innerHTML = '';
+                for (let id in students) {
+                    const s = students[id];
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                <td>${s.rollNo}</td>
+                <td>${s.name}</td>
+                <td>${s.section}</td>
+                <td>
+                    <button onclick="editStudent('${id}')">Edit</button>
+                    <button onclick="deleteStudent('${id}')">Delete</button>
+                </td>
+            `;
+                    studentsTableBody.appendChild(row);
+                }
+            });
+        }
+
+        // ---------------- ADD STUDENT ----------------
+        function addStudent() {
+            const name = document.getElementById('stuName').value.trim();
+            const rollNo = document.getElementById('stuRoll').value.trim();
+            const section = document.getElementById('stuSection').value;
+            if (!name || !rollNo) { alert("Fill all fields"); return; }
+            const newId = db.ref().child('students').push().key;
+            db.ref('students/' + newId).set({ name, rollNo, section });
+            document.getElementById('stuName').value = '';
+            document.getElementById('stuRoll').value = '';
+            loadStudents();
+        }
+
+        // ---------------- EDIT STUDENT ----------------
+        function editStudent(id) {
+            db.ref('students/' + id).once('value').then(snap => {
+                const s = snap.val();
+                const newName = prompt("Edit name:", s.name);
+                const newRoll = prompt("Edit roll no:", s.rollNo);
+                const newSection = prompt("Edit section:", s.section);
+                if (newName && newRoll && newSection) {
+                    db.ref('students/' + id).update({ name: newName, rollNo: newRoll, section: newSection });
+                    loadStudents();
+                }
+            });
+        }
+
+        // ---------------- DELETE STUDENT ----------------
+        function deleteStudent(id) {
+            if (confirm("Delete this student?")) {
+                db.ref('students/' + id).remove();
+                loadStudents();
+            }
+        }
+
+        // ---------------- LOAD TEACHERS ----------------
+        // function loadTeachers() {
+        //     db.ref('teachers').once('value').then(snapshot => {
+        //         const teachers = snapshot.val();
+        //         // console.log(snapshot.val(), "sdfef")
+        //         teachersTableBody.innerHTML = '';
+        //         for (let id in teachers) {
+        //             const t = teachers[id];
+        //             // console.log(t.subjects[0].name)
+        //             let totalSub = t.subjects.length;
+        //             console.log(totalSub)
+        //             const row = document.createElement('tr');
+        //             row.innerHTML = `
+        //         <td>${id}</td>
+        //         <td>${t.name}</td>
+        //         <td>${t.email}</td>
+        //         for(let i = 0; i< totalSub;i++){
+        //          for(let i = 0; i< totalSub;i++){
+        //         }
+        //         }
+        //         <td>${t.subjects[0].name}</td>
+        //         <td>
+        //             <button onclick="editTeacher('${id}')">Edit</button>
+        //             <button onclick="deleteTeacher('${id}')">Delete</button>
+        //         </td>
+        //     `;
+        //             teachersTableBody.appendChild(row);
+        //         }
+        //     });
+        // }
+function loadTeachers() {
+    db.ref('teachers').once('value').then(snapshot => {
+        const teachers = snapshot.val();
+        teachersTableBody.innerHTML = '';
+
+        for (let id in teachers) {
+            const t = teachers[id];
+            
+            // Handle subjects properly
+            let subjectsHTML = '';
+            if (t.subjects && t.subjects.length > 0) {
+                for (let i = 0; i < t.subjects.length; i++) {
+                    // Handle if subject is a string or an object like {name: "Math"}
+                    const subName = typeof t.subjects[i] === 'object' ? t.subjects[i].name : t.subjects[i];
+                    subjectsHTML += `<div>${subName}</div>`;
+                }
+            } else {
+                subjectsHTML = '<div>No subjects</div>';
+            }
+
+            // Create table row
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${id}</td>
+                <td>${t.name}</td>
+                <td>${t.email}</td>
+                <td>${subjectsHTML}</td>
+                <td>
+                    <button onclick="editTeacher('${id}')">Edit</button>
+                    <button onclick="deleteTeacher('${id}')">Delete</button>
+                </td>
+            `;
+            teachersTableBody.appendChild(row);
+        }
+    });
+}
+
+        // ---------------- ADD TEACHER ----------------
+        // function addTeacher() {
+        //     const name = document.getElementById('teacherName').value.trim();
+        //     const email = document.getElementById('teacherEmail').value.trim();
+        //     const subjects = document.getElementById('teacherSubjects').value.split(',').map(s => s.trim()).filter(s => s);
+        //     if (!name || !email || subjects.length === 0) { alert("Fill all fields"); return; }
+        //     // const newId = db.ref().child('teachers').push().key;
+        //     const newId = db.ref().child('teachers').push().key;
+        //     db.ref('teachers/' + newId).set({ name, email, subjects });
+        //     document.getElementById('teacherName').value = '';
+        //     document.getElementById('teacherEmail').value = '';
+        //     document.getElementById('teacherSubjects').value = '';
+        //     loadTeachers();
+        // }
+
+        function addTeacher() {
+            const name = document.getElementById('teacherName').value.trim();
+            const email = document.getElementById('teacherEmail').value.trim();
+
+            // Get selected subjects from multi-select
+            const selectedOptions = Array.from(document.getElementById('teacherSubjects').selectedOptions);
+            const subjects = selectedOptions.map(option => option.value);
+
+            if (!name || !email || subjects.length === 0) {
+                alert("Please fill all fields and select at least one subject");
+                return;
+            }
+
+            // Generate a readable teacher ID (optional)
+            const newId = 'teacher' + Date.now();
+
+            db.ref('teachers/' + newId).set({ name, email, subjects })
+                .then(() => {
+                    alert("Teacher added successfully!");
+                    document.getElementById('teacherName').value = '';
+                    document.getElementById('teacherEmail').value = '';
+                    // Deselect all subjects
+                    selectedOptions.forEach(option => option.selected = false);
+                    loadTeachers();
+                })
+                .catch(err => alert("Error: " + err));
+        }
+
+
+        // ---------------- EDIT TEACHER ----------------
+        function editTeacher(id) {
+            db.ref('teachers/' + id).once('value').then(snap => {
+                const t = snap.val();
+                const newName = prompt("Edit name:", t.name);
+                const newEmail = prompt("Edit email:", t.email);
+                const newSubjects = prompt("Edit subjects (comma separated):", t.subjects.join(',')).split(',').map(s => s.trim()).filter(s => s);
+                if (newName && newEmail && newSubjects.length > 0) {
+                    db.ref('teachers/' + id).update({ name: newName, email: newEmail, subjects: newSubjects });
+                    loadTeachers();
+                }
+            });
+        }
+
+        // ---------------- DELETE TEACHER ----------------
+        function deleteTeacher(id) {
+            if (confirm("Delete this teacher?")) {
+                db.ref('teachers/' + id).remove();
+                loadTeachers();
+            }
+        }
+
+        // ---------------- LOGOUT ----------------
+        function logout() {
+            localStorage.removeItem('userRole');
+            localStorage.removeItem('userId');
+            window.location.href = 'login.html';
+        }
+
+        const ttSection = document.getElementById('ttSection');
+        const ttDay = document.getElementById('ttDay');
+        const timetableTableBody = document.querySelector('#timetableTable tbody');
+
+        let currentTT = [];
+        let currentTTSection = ttSection.value;
+        let currentTTDay = ttDay.value;
+
+        // Load timetable when section/day changes
+        ttSection.addEventListener('change', () => { currentTTSection = ttSection.value; loadTimetable(); });
+        ttDay.addEventListener('change', () => { currentTTDay = ttDay.value; loadTimetable(); });
+
+        function loadTimetable() {
+            db.ref(`timetable/${currentTTSection}/${currentTTDay}`).once('value').then(snapshot => {
+                currentTT = snapshot.val();
+                renderTimetable();
+            });
+        }
+
+        // function renderTimetable() {
+        //     timetableTableBody.innerHTML = '';
+        //     console.log(Object.keys(currentTT).sort())
+        //     for (let time in currentTT) {
+        //         console.log(time)
+        //         const lec = currentTT[time];
+        //         const row = document.createElement('tr');
+        //         row.innerHTML = `
+        //              <td>${lec.subject}</td>
+        //         <td>${time}</td>
+        //         <td>
+        //             <button onclick="editTeacher('${time}')">Edit</button>
+        //             <button onclick="deleteLecture(${time})">Delete</button>
+        //         </td>`;
+        //         timetableTableBody.appendChild(row);
+
+        //     }
+        // }
+
+        function renderTimetable() {
+            timetableTableBody.innerHTML = '';
+            if (!currentTT) return;
+
+            const currentMinutes = getCurrentMinutes();
+
+            // get sorted times
+            const times = Object.keys(currentTT)
+                .sort((a, b) => a.split('-')[0].localeCompare(b.split('-')[0]));
+
+            times.forEach(time => {
+                const lec = currentTT[time];
+                const [startMinutes, endMinutes] = getSlotRangeMinutes(time);
+                const isCurrent = currentMinutes >= startMinutes && currentMinutes < endMinutes;
+
+                const row = document.createElement('tr');
+                if (isCurrent) row.classList.add('current-lecture');
+                row.innerHTML = `
+      <td>${lec.subject}</td>
+      <td>${time}</td>
+      <td>
+        <button onclick="editTeacher('${time}')">Edit</button>
+        <button onclick="deleteLecture('${time}')">Delete</button>
+      </td>
+    `;
+                timetableTableBody.appendChild(row);
+            });
+        }
+
+
+        function addLecture() {
+            const subj = document.getElementById('newSubject').value.trim();
+            const time = document.getElementById('newTime').value.trim();
+            if (!subj || !time) { alert("Fill both fields"); return; }
+            currentTT.push({ subject: subj, time: time });
+            renderTimetable();
+            document.getElementById('newSubject').value = '';
+            document.getElementById('newTime').value = '';
+        }
+
+        function deleteLecture(index) {
+            if (confirm("Delete this lecture?")) {
+                currentTT.splice(index, 1);
+                renderTimetable();
+            }
+        }
+
+        function saveTimetable() {
+            db.ref(`timetable/${currentTTSection}/${currentTTDay}`).set(currentTT)
+                .then(() => alert("Timetable saved successfully"))
+                .catch(err => alert("Error: " + err));
+        }
+
+        // Convert time string "HH:MM-HH:MM" → [startMinutes, endMinutes]
+        function getSlotRangeMinutes(slot) {
+            const [start, end] = slot.split('-').map(t => t.trim());
+            const [sh, sm] = start.split(':').map(Number);
+            const [eh, em] = end.split(':').map(Number);
+
+            // assume all stored in 24h with zero padding
+            const startMinutes = sh * 60 + sm;
+            const endMinutes = eh * 60 + em;
+            return [startMinutes, endMinutes];
+        }
+
+        // Current time in minutes since midnight
+        function getCurrentMinutes() {
+            const now = new Date();
+            return now.getHours() * 60 + now.getMinutes();
+        }
+
+
+        // Initial load
+        // loadStudents();
+        loadTeachers();
+        loadTimetable();
+
+    </script>
+</body>
+
+</html>

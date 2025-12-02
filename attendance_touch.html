@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Touch Attendance</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: #f4f6f9;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        select, input[type="date"], button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #CCC;
+        }
+
+        .student-card {
+            padding: 25px;
+            background: #eef7ff;
+            border-left: 5px solid #007bff;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        .btn-large {
+            padding: 20px;
+            font-size: 18px;
+            width: 48%;
+        }
+
+        .present {
+            background: #28a745;
+            color: white;
+        }
+
+        .absent {
+            background: #dc3545;
+            color: white;
+        }
+
+        .nav-btn {
+            margin-top: 15px;
+            width: 48%;
+            padding: 15px;
+            font-size: 16px;
+        }
+
+        .save-btn {
+            background: #007bff;
+            color: white;
+            margin-top: 20px;
+            padding: 15px;
+        }
+
+        .status-tag {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .status-present {
+            background: #c8f7c5;
+        }
+
+        .status-absent {
+            background: #f7c5c5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Touch-Friendly Attendance</h2>
+
+        <label>Section:</label>
+        <select id="sectionSelect"></select>
+
+        <label>Lecture:</label>
+        <select id="lectureSelect"></select>
+
+        <label>Date:</label>
+        <input type="date" id="attendanceDate">
+
+        <div class="student-card" id="studentCard">
+            <h3 id="studentName">Loading...</h3>
+            <p id="studentRoll"></p>
+            <p class="status-tag" id="statusTag">-</p>
+
+            <div>
+                <button class="btn-large present" onclick="setStatus('present')">PRESENT</button>
+                <button class="btn-large absent" onclick="setStatus('absent')">ABSENT</button>
+            </div>
+
+            <div>
+                <button class="nav-btn" onclick="prevStudent()">⬅ Prev</button>
+                <button class="nav-btn" onclick="nextStudent()">Next ➡</button>
+            </div>
+        </div>
+
+        <button class="save-btn" onclick="saveAttendance()">Save Attendance</button>
+    </div>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyAPt4vC-zOJ2yQT4Zr_wHcphRoR8wyTOzU",
+            authDomain: "attendance-system-64c3e.firebaseapp.com",
+            databaseURL: "https://attendance-system-64c3e-default-rtdb.firebaseio.com",
+            projectId: "attendance-system-64c3e",
+            storageBucket: "attendance-system-64c3e.firebasestorage.app",
+            messagingSenderId: "393280403965",
+            appId: "1:393280403965:web:3184dbcf3e066775090194"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.database();
+
+        const sectionSelect = document.getElementById("sectionSelect");
+        const lectureSelect = document.getElementById("lectureSelect");
+        const dateInput = document.getElementById("attendanceDate");
+
+        const nameEl = document.getElementById("studentName");
+        const rollEl = document.getElementById("studentRoll");
+        const statusTag = document.getElementById("statusTag");
+
+        let studentsList = [];
+        let index = 0;
+        let attendanceData = {};
+
+        dateInput.value = new Date().toISOString().slice(0, 10);
+
+        const timetable = {
+            "3A": ["Java", "DBMS", "OS", "CN", "CN", "DBMS"],
+            "3B": ["Java", "DBMS", "OS", "CN", "CN", "DBMS"],
+            "3C": ["Java", "DBMS", "OS", "CN", "CN", "DBMS"],
+            "3D": ["Java", "DBMS", "OS", "CN", "CN", "DBMS"],
+            "3E": ["Java", "DBMS", "OS", "CN", "CN", "DBMS"],
+            "3F": ["Java", "DBMS", "OS", "CN", "CN", "DBMS"]
+        };
+
+        db.ref("students").once("value").then(snap => {
+            const data = snap.val();
+            const sections = [...new Set(Object.values(data).map(s => s.section))];
+            sectionSelect.innerHTML = sections.map(s => `<option>${s}</option>`).join("");
+            loadLectures();
+            loadStudents();
+        });
+
+        sectionSelect.addEventListener("change", () => { loadLectures(); loadStudents(); });
+        lectureSelect.addEventListener("change", loadStudents);
+        dateInput.addEventListener("change", loadStudents);
+
+        function loadLectures() {
+            const sec = sectionSelect.value;
+            lectureSelect.innerHTML = timetable[sec].map(l => `<option>${l}</option>`).join("");
+        }
+
+        function loadStudents() {
+            const section = sectionSelect.value;
+            const date = dateInput.value;
+            const lecture = lectureSelect.value;
+
+            attendanceData = {};
+            index = 0;
+
+            db.ref("students").orderByChild("section").equalTo(section).once("value")
+                .then(snap => {
+                    studentsList = Object.entries(snap.val()).map(([id, data]) => ({ id, ...data }));
+                    showStudent();
+                });
+        }
+
+        function showStudent() {
+            if (studentsList.length === 0) return;
+
+            const s = studentsList[index];
+            nameEl.textContent = s.name;
+            rollEl.textContent = "Roll: " + s.rollNo;
+
+            const status = attendanceData[s.id] || "-";
+            statusTag.textContent = status;
+            statusTag.className = "status-tag " + (status === "present" ? "status-present" : status === "absent" ? "status-absent" : "");
+        }
+
+        function setStatus(status) {
+            const s = studentsList[index];
+            attendanceData[s.id] = status;
+            showStudent();
+            nextStudent();
+        }
+
+        function nextStudent() {
+            if (index < studentsList.length - 1) index++;
+            showStudent();
+        }
+
+        function prevStudent() {
+            if (index > 0) index--;
+            showStudent();
+        }
+
+        function saveAttendance() {
+            const section = sectionSelect.value;
+            const lecture = lectureSelect.value;
+            const date = dateInput.value;
+
+            const updates = {};
+            for (let id in attendanceData) {
+                updates[`attendance/${section}/${date}/${lecture}/${id}`] = attendanceData[id];
+            }
+
+            db.ref().update(updates).then(() => alert("Attendance saved!"));
+        }
+    </script>
+
+</body>
+</html>

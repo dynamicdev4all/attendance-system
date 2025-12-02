@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ERP Login</title>
+<style>
+body { font-family: Arial, sans-serif; margin:50px; text-align:center;}
+input, button { margin:5px; padding:8px; width:250px;}
+button { cursor:pointer;}
+</style>
+</head>
+<body>
+<h1>Login - Attendance ERP</h1>
+
+<input type="email" id="email" placeholder="Email"><br>
+<input type="password" id="password" placeholder="Password"><br>
+<button onclick="login()">Login</button>
+<p id="msg" style="color:red;"></p>
+
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+
+<script>
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAPt4vC-zOJ2yQT4Zr_wHcphRoR8wyTOzU",
+  authDomain: "attendance-system-64c3e.firebaseapp.com",
+  databaseURL: "https://attendance-system-64c3e-default-rtdb.firebaseio.com",
+  projectId: "attendance-system-64c3e",
+  storageBucket: "attendance-system-64c3e.firebasestorage.app",
+  messagingSenderId: "393280403965",
+  appId: "1:393280403965:web:3184dbcf3e066775090194",
+  measurementId: "G-DNBJT43SWB"
+};
+firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
+const db = firebase.database();
+
+function login(){
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value.trim();
+    if(!email || !password){ 
+        document.getElementById('msg').innerText = "Enter email and password";
+        return; 
+    } 
+
+    auth.signInWithEmailAndPassword(email,password)
+    .then(res=>{
+        // Check if user is admin or teacher
+        db.ref('teachers').orderByChild('email').equalTo(email).once('value').then(snapshot=>{
+            if(snapshot.exists()){
+                localStorage.setItem('userRole','teacher');
+                const teacherId = Object.keys(snapshot.val())[0];
+                localStorage.setItem('userId',teacherId);
+                window.location.href = 'attendance.html';
+            } else if(email === 'admin@rdec.in'){ // hardcoded admin
+                localStorage.setItem('userRole','admin');
+                window.location.href = 'admin.html';
+            } else {
+                document.getElementById('msg').innerText = "User not found";
+            }
+        });
+    })
+    .catch(err=>{
+        document.getElementById('msg').innerText = err.message;
+    });
+}
+</script>
+</body>
+</html>

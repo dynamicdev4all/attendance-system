@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance ERP - Attendance</title>
+    <style>
+        /* ---------- Reset & Fonts ---------- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* ---------- Container ---------- */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* ---------- Form Elements ---------- */
+        select,
+        input[type="date"],
+        input[type="text"],
+        button {
+            margin: 5px 5px 15px 0;
+            padding: 10px;
+            font-size: 14px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            background-color: #007bff;
+            color: #fff;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        button.secondary {
+            background-color: #6c757d;
+        }
+
+        button.secondary:hover {
+            background-color: #5a6268;
+        }
+
+        /* ---------- Summary Card ---------- */
+        .summary {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #e9f5ff;
+            border-left: 5px solid #007bff;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .summary div {
+            text-align: center;
+        }
+
+        /* ---------- Table ---------- */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 15px;
+            background: #fff;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .present {
+            background-color: #c8f7c5;
+            font-weight: bold;
+        }
+
+        .absent {
+            background-color: #f7c5c5;
+            font-weight: bold;
+        }
+
+        #searchBox {
+            width: 300px;
+            display: inline-block;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media screen and (max-width: 768px) {
+            .summary {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            #searchBox {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Attendance Marking</h1>
+        <button class="secondary" onclick="logout()">Logout</button><br>
+
+        <div>
+            <label for="sectionSelect">Section:</label>
+            <select id="sectionSelect"></select>
+
+            <label for="lectureSelect">Lecture:</label>
+            <select id="lectureSelect"></select>
+
+            <label for="attendanceDate">Date:</label>
+            <input type="date" id="attendanceDate">
+
+            <button onclick="markAll('present')">Mark All Present</button>
+            <button onclick="markAll('absent')">Mark All Absent</button>
+            <button onclick="saveAttendance()">Save Attendance</button>
+            <button onclick="">Analyze Attendance</button>
+
+            <input type="text" id="searchBox" placeholder="Search by name or roll no" oninput="filterTable()">
+        </div>
+
+        <div class="summary" id="summary">
+            <div>Total: 0</div>
+            <div>Present: 0</div>
+            <div>Absent: 0</div>
+            <div>% Attendance: 0%</div>
+        </div>
+
+        <table id="studentsTable">
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyAPt4vC-zOJ2yQT4Zr_wHcphRoR8wyTOzU",
+            authDomain: "attendance-system-64c3e.firebaseapp.com",
+            databaseURL: "https://attendance-system-64c3e-default-rtdb.firebaseio.com",
+            projectId: "attendance-system-64c3e",
+            storageBucket: "attendance-system-64c3e.firebasestorage.app",
+            messagingSenderId: "393280403965",
+            appId: "1:393280403965:web:3184dbcf3e066775090194",
+            measurementId: "G-DNBJT43SWB"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.database();
+
+        const sectionSelect = document.getElementById('sectionSelect');
+        const lectureSelect = document.getElementById('lectureSelect');
+        const studentsTableBody = document.querySelector('#studentsTable tbody');
+        const attendanceDate = document.getElementById('attendanceDate');
+        const summaryDiv = document.getElementById('summary');
+        const searchBox = document.getElementById('searchBox');
+        attendanceDate.value = new Date().toISOString().slice(0, 10);
+
+        let userRole = localStorage.getItem('userRole');
+        let userId = localStorage.getItem('userId');
+        if (!userRole || !userId) { alert("Login first"); window.location.href = "login.html"; }
+
+        // Local in-memory attendance
+        let attendanceData = {};
+
+        // Load Sections
+        db.ref('students').once('value').then(snapshot => {
+            const students = snapshot.val() || {};
+            const sections = [...new Set(Object.values(students).map(s => s.section))];
+            sectionSelect.innerHTML = sections.map(s => `<option value="${s}">${s}</option>`).join('');
+            loadLectures();
+            loadStudents();
+        });
+        sectionSelect.addEventListener('change', () => { loadLectures(); loadStudents(); });
+        lectureSelect.addEventListener('change', loadStudents);
+        attendanceDate.addEventListener('change', loadStudents);
+
+        function loadLectures() {
+            const section = sectionSelect.value;
+            const timetable = {
+                "3A": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3B": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3C": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3D": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3E": ["Java", "DSA", "OS", "CN", "CN", "DBMS"],
+                "3F": ["Java", "DSA", "OS", "CN", "CN", "DBMS"]
+            };
+            const lectures = timetable[section] || [];
+            lectureSelect.innerHTML = lectures.map(l => `<option value="${l}">${l}</option>`).join('');
+        }
+
+        function loadStudents() {
+            const section = sectionSelect.value;
+            const lecture = lectureSelect.value;
+            const date = attendanceDate.value;
+            attendanceData = {}; // reset local state
+
+            db.ref('students').orderByChild('section').equalTo(section).once('value')
+                .then(snapshot => {
+                    const students = snapshot.val() || {};
+                    studentsTableBody.innerHTML = '';
+                    let presentCount = 0, total = 0;
+                    const promises = [];
+
+                    for (let id in students) {
+                        promises.push(
+                            db.ref(`attendance/${section}/${date}/${lecture}/${id}`).once('value')
+                                .then(snap => {
+                                    const status = snap.val() || 'absent';
+                                    attendanceData[id] = status;
+                                    if (status === 'present') presentCount++;
+                                    total++;
+                                    const row = document.createElement('tr');
+                                    row.innerHTML = `
+                                        <td>${students[id].rollNo}</td>
+                                        <td>${students[id].name}</td>
+                                        <td class="${status}" id="status-${id}">${status}</td>
+                                        <td>
+                                            <button onclick="setStatus('${id}','present')">Present</button>
+                                            <button onclick="setStatus('${id}','absent')">Absent</button>
+                                        </td>
+                                    `;
+                                    studentsTableBody.appendChild(row);
+                                })
+                        );
+                    }
+
+                    Promise.all(promises).then(() => updateSummary());
+                });
+        }
+
+        function setStatus(studentId, status) {
+            attendanceData[studentId] = status;
+            const cell = document.getElementById(`status-${studentId}`);
+            cell.textContent = status;
+            cell.className = status;
+            updateSummary();
+        }
+
+        function markAll(status) {
+            Object.keys(attendanceData).forEach(id => {
+                attendanceData[id] = status;
+                const cell = document.getElementById(`status-${id}`);
+                if (cell) {
+                    cell.textContent = status;
+                    cell.className = status;
+                }
+            });
+            updateSummary();
+        }
+
+        function updateSummary() {
+            const total = Object.keys(attendanceData).length;
+            const presentCount = Object.values(attendanceData).filter(s => s === 'present').length;
+            summaryDiv.innerHTML = `
+                <div><strong>Total:</strong> ${total}</div>
+                <div><strong>Present:</strong> ${presentCount}</div>
+                <div><strong>Absent:</strong> ${total - presentCount}</div>
+                <div><strong>% Attendance:</strong> ${total ? ((presentCount / total) * 100).toFixed(2) : 0}%</div>
+            `;
+        }
+
+        function saveAttendance() {
+            const section = sectionSelect.value;
+            const lecture = lectureSelect.value;
+            const date = attendanceDate.value;
+
+            const updates = {};
+            Object.keys(attendanceData).forEach(id => {
+                updates[`attendance/${section}/${date}/${lecture}/${id}`] = attendanceData[id];
+            });
+
+            db.ref().update(updates)
+                .then(() => {
+                    alert("✅ Attendance saved successfully!");
+                })
+                .catch(err => alert("❌ Error saving: " + err));
+        }
+
+        function filterTable() {
+            const filter = searchBox.value.toLowerCase();
+            const rows = studentsTableBody.querySelectorAll('tr');
+            rows.forEach(row => {
+                const roll = row.cells[0].textContent.toLowerCase();
+                const name = row.cells[1].textContent.toLowerCase();
+                row.style.display = (roll.includes(filter) || name.includes(filter)) ? '' : 'none';
+            });
+        }
+
+        function logout() {
+            localStorage.removeItem('userRole');
+            localStorage.removeItem('userId');
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>

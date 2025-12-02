@@ -1,0 +1,20 @@
+{
+    "teachers": {
+        "teacher1": {
+            "name": "Vivek Kumar",
+            "email": "vivek@example.com",
+            "subjects": [
+                "Java",
+                "DBMS"
+            ]
+        },
+        "teacher2": {
+            "name": "Sevy Singh",
+            "email": "sevy@example.com",
+            "subjects": [
+                "OS",
+                "CN"
+            ]
+        }
+    }
+}
